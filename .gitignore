@@ -1,0 +1,19 @@
+# 构建产物（请自行运行 build_exe.py 生成）
+dist/
+build/
+*.spec
+*.exe
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+启动错误.log

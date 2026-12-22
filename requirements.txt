@@ -1,0 +1,6 @@
+# 运行 archive_extractor.pyw / extractor_core.py 只需要 Python 标准库（含 tkinter），无需安装任何第三方包。
+# 仅当你要重新生成图标 / 运行界面截图测试时需要 Pillow：
+Pillow>=10.0
+
+# 仅当你要构建单文件 EXE 时需要（详见 README「构建 EXE」）：
+# pyinstaller>=6.0
